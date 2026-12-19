@@ -1,0 +1,8 @@
+# Entregables generados (zip, html de una pieza, capturas)
+entrega/
+
+# Borradores de imágenes que la web no usa
+assets/picos.png
+assets/stack.svg
+assets/zenith-logo.png
+assets/zenith.webp

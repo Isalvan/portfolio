@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f7f2" />
+    <meta
+      name="description"
+      content="Álvaro Berodia, desarrollador backend en Cantabria. Proyectos de APIs, automatización y sistemas orientados a eventos."
+    />
+    <title>Álvaro Berodia — Desarrollador backend</title>
+    <link rel="icon" href="assets/ab.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/picos.webp" as="image" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="portfolio.js"></script>
+  </head>
+  <body id="inicio">
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" /></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19M4 13l8 8 8-8" /></symbol>
+      <symbol id="gh" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 .7A11.55 11.55 0 0 0 8.35 23.2c.58.1.79-.25.79-.55v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.28-1.69-1.28-1.69-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.74-1.55-2.58-.29-5.3-1.29-5.3-5.75 0-1.27.46-2.31 1.2-3.12-.12-.29-.52-1.47.12-3.07 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.84 0c2.22-1.5 3.2-1.19 3.2-1.19.64 1.6.24 2.78.12 3.07.74.81 1.2 1.85 1.2 3.12 0 4.47-2.72 5.45-5.31 5.74.42.37.79 1.07.79 2.17v3.16c0 .31.21.66.8.55A11.55 11.55 0 0 0 12 .7Z"
+        />
+      </symbol>
+      <symbol id="li" viewBox="0 0 24 24">
+        <path
+          stroke="none"
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M3.3 1h17.4A2.3 2.3 0 0 1 23 3.3v17.4a2.3 2.3 0 0 1-2.3 2.3H3.3A2.3 2.3 0 0 1 1 20.7V3.3A2.3 2.3 0 0 1 3.3 1ZM4.4 9.5h3.25v10H4.4ZM6 4.25a1.86 1.86 0 1 0 .01 3.72A1.86 1.86 0 1 0 6 4.25ZM9.7 9.5v10h3.24v-5.06c0-1.51.38-2.52 1.91-2.52 1.51 0 1.68 1.21 1.68 2.6v4.98h3.26v-5.58c0-2.79-.73-4.65-3.75-4.65-1.52 0-2.62.8-3.09 1.6h-.05V9.5Z"
+        />
+      </symbol>
+      <symbol id="pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+        <circle cx="12" cy="10" r="2.7" />
+      </symbol>
+      <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19" /></symbol>
+    </svg>
+    <a class="skip" href="#principal">Saltar al contenido</a>
+    <header class="wrap">
+      <a class="brand" aria-label="Álvaro Berodia, inicio" href="#inicio"
+        ><img src="assets/ab.svg" alt="" width="58" height="30"
+      /></a>
+      <button class="menu" aria-label="Menú" aria-expanded="false" aria-controls="nav"
+        ><span></span><span></span
+      ></button>
+      <nav id="nav" aria-label="Principal">
+        <a href="#inicio" aria-current="location">Inicio</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+      </nav>
+      <a class="pill contact" href="#contacto"
+        >Contacto <svg><use href="#ne" /></svg
+      ></a>
+    </header>
+    <main id="principal">
+      <section class="hero wrap" aria-labelledby="nombre">
+        <div class="intro">
+          <p class="role mono"><span></span>Backend Developer</p>
+          <h1 id="nombre">Álvaro<br />Berodia<span>.</span></h1>
+          <p class="pitch">Construyo APIs que conectan aplicaciones y automatizan tareas cotidianas.</p>
+          <div class="actions">
+            <a class="pill black" href="#proyectos"
+              >Ver proyectos <svg><use href="#down" /></svg
+            ></a>
+            <a
+              class="social"
+              href="https://github.com/Isalvan"
+              target="_blank"
+              rel="noopener"
+              aria-label="GitHub de Álvaro"
+              ><svg><use href="#gh" /></svg
+            ></a>
+            <a
+              class="social"
+              href="https://www.linkedin.com/in/alvaro-berodia"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn de Álvaro"
+              ><svg><use href="#li" /></svg
+            ></a>
+          </div>
+        </div>
+        <figure class="landscape">
+          <svg class="contours" aria-hidden="true" viewBox="0 0 800 520"></svg>
+          <img
+            class="peaks"
+            src="assets/picos.webp"
+            alt="Ilustración de los Picos de Europa con un sol naranja"
+            width="1536"
+            height="1024"
+            fetchpriority="high"
+          />
+          <i class="reg nw"></i><i class="reg sw"></i><i class="reg se"></i><i class="reg ne"></i>
+          <figcaption class="mono"
+            ><svg><use href="#pin" /></svg>Cantabria, ES</figcaption
+          >
+        </figure>
+      </section>
+
+      <section class="projects wrap" id="proyectos" aria-labelledby="work">
+        <div class="section-top">
+          <h2 id="work">Proyectos<sup class="mono">(04)</sup></h2>
+          <div class="views" role="group" aria-label="Vista de proyectos">
+            <button aria-pressed="true" title="Cuadrícula" aria-label="Ver en cuadrícula" data-layout="grid"
+              ><svg viewBox="0 0 24 24">
+                <path
+                  stroke="none"
+                  fill="currentColor"
+                  d="M2 2h8.5v8.5H2zm11.5 0H22v8.5h-8.5zM2 13.5h8.5V22H2zm11.5 0H22V22h-8.5z"
+                /></svg
+            ></button>
+            <button aria-pressed="false" title="Lista" aria-label="Ver en lista" data-layout="list"
+              ><svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20" /></svg
+            ></button>
+          </div>
+        </div>
+        <div id="works" class="grid">
+          <button class="project" data-id="flowt" aria-haspopup="dialog">
+            <span class="cover flowt" aria-hidden="true">
+              <svg class="waves" viewBox="0 0 600 330" preserveAspectRatio="none"></svg>
+              <span class="wordmark"><img src="assets/flowt-logo.png" alt="" />Flowt</span>
+              <span class="phone"><img src="assets/app.png" alt="" /></span>
+            </span>
+            <span class="summary"
+              ><span><strong>Flowt</strong><span>Finanzas personales automatizadas</span></span
+              ><svg><use href="#ne" /></svg
+            ></span>
+          </button>
+          <button class="project" data-id="aether" aria-haspopup="dialog">
+            <span class="cover aether" aria-hidden="true">
+              <span class="wordmark"
+                ><svg viewBox="0 0 40 40">
+                  <circle cx="20" cy="20" r="18" stroke-width="3" />
+                  <path stroke-width="2.5" d="M20 6Q21 18 34 20 21 21 20 34 19 21 6 20 19 18 20 6Z" /></svg
+                >Aether</span
+              >
+              <span class="map-cta"
+                ><svg viewBox="0 0 24 24"><path d="M6 4L20 12 6 20Z" fill="currentColor" /></svg>Ver
+                recorrido</span
+              >
+              <span class="map-scene">
+                <img src="assets/aether.svg" width="640" height="224" alt="" />
+                <svg class="roads" viewBox="0 0 640 224" aria-hidden="true">
+                  <g class="track">
+                    <path d="M149 151 L176 166 L232 135" />
+                    <path d="M408 135 L464 166 L491 151" />
+                  </g>
+                  <g class="markers">
+                    <circle cx="149" cy="151" r="5" />
+                    <circle cx="232" cy="135" r="5" />
+                    <circle cx="408" cy="135" r="5" />
+                    <circle cx="491" cy="151" r="5" />
+                  </g>
+                  <path fill="#21211e" stroke="none" d="M194 148l14 1-7 12zm237-6 7 12-14-1z" />
+                  <g class="packet" opacity="0">
+                    <circle r="19" opacity=".22" fill="#ff511c" stroke="none" />
+                    <circle r="9" stroke="#1b1b19" fill="#ff511c" stroke-width="2.5" />
+                    <circle r="3" fill="#fff" stroke="none" />
+                  </g>
+                </svg>
+              </span>
+              <span class="map-key"><span>Zenith</span><span>Aether</span><span>Flowt</span></span>
+            </span>
+            <span class="summary"
+              ><span><strong>Aether</strong><span>2.787 tests superados · Despliegue continuo</span></span
+              ><svg><use href="#ne" /></svg
+            ></span>
+          </button>
+          <button class="project" data-id="zenith" aria-haspopup="dialog">
+            <span class="cover zenith" aria-hidden="true">
+              <span class="zen-mark"><img src="assets/zenith-movil.jpg" alt="" /></span>
+              <span class="zen-phone"><img src="assets/zenith-movil.jpg" alt="" /></span>
+            </span>
+            <span class="summary"
+              ><span><strong>Zenith</strong><span>Rutinas, registro de series y progreso semanal</span></span
+              ><svg><use href="#ne" /></svg
+            ></span>
+          </button>
+          <button class="project" data-id="jobify" aria-haspopup="dialog">
+            <span class="cover jobify" aria-hidden="true">
+              <span class="wordmark"><img src="assets/jobify.svg" alt="" />Jobify</span>
+              <span class="jobs"><img src="assets/jobify.webp" alt="" /></span>
+            </span>
+            <span class="summary"
+              ><span><strong>Jobify</strong><span>Plataforma de empleo y selección</span></span
+              ><svg><use href="#ne" /></svg
+            ></span>
+          </button>
+        </div>
+      </section>
+      <section class="story wrap" id="historia" aria-labelledby="storytitle">
+        <div>
+          <p class="mono kicker">Un reto personal</p>
+          <h2 id="storytitle">Si no entreno,<br />ahorro<span>.</span></h2>
+          <p
+            >Quería ser más constante en el gimnasio. Decidí apartar algo de mi dinero para salir por cada
+            entrenamiento que me saltara. Conecté tres de mis apps para que lo hicieran por mí.</p
+          >
+          <ol class="route">
+            <li
+              ><span class="mono" aria-hidden="true">01</span
+              ><p
+                ><strong>Zenith</strong> compara las sesiones que he completado con mi objetivo semanal.</p
+              ></li
+            >
+            <li
+              ><span class="mono" aria-hidden="true">02</span
+              ><p
+                ><strong>Aether</strong> multiplica las sesiones que me faltan por el importe que fijé para
+                cada una.</p
+              ></li
+            >
+            <li
+              ><span class="mono" aria-hidden="true">03</span
+              ><p
+                ><strong>Flowt</strong> pasa esa cantidad de la hucha de ocio a la de ahorro. Mi saldo en el
+                banco sigue igual.</p
+              ></li
+            >
+          </ol>
+        </div>
+        <div class="week" role="group" aria-labelledby="week-title">
+          <div class="week-head"
+            ><h3 id="week-title">Prueba la regla</h3><span class="mono">Simulación</span></div
+          >
+          <p
+            >Esta semana tengo 50 € para salir y quiero entrenar 3 veces. Por cada sesión que me falte, aparto
+            5 €.</p
+          >
+          <div class="counter">
+            <span id="session-label">Sesiones completadas</span>
+            <div role="group" aria-labelledby="session-label">
+              <button id="less" aria-label="Quitar una sesión"
+                ><svg viewBox="0 0 24 24"><path d="M5 12h14" /></svg
+              ></button>
+              <span id="count">2 de 3</span>
+              <button id="more" aria-label="Añadir una sesión"
+                ><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" /></svg
+              ></button>
+            </div>
+          </div>
+          <div class="meter" aria-hidden="true"><i class="filled"></i><i class="filled"></i><i></i></div>
+          <div class="wallets">
+            <div><span>Para salir</span><strong id="leisure">45 €</strong></div>
+            <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M2 12h27m-9-9 9 9-9 9" /></svg>
+            <div><span>Para ahorrar</span><strong id="savings">5 €</strong></div>
+          </div>
+          <output id="status" aria-live="polite" aria-atomic="true"
+            >Me falta una sesión. Flowt aparta 5 € para ahorrar.</output
+          >
+          <button id="connection">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8 16a6.5 6.5 0 0 1 8 0M12 20h.01" />
+              <path class="slash" d="M2 2l20 20" />
+            </svg>
+            <span>¿Y si se corta la conexión?</span>
+          </button>
+        </div>
+      </section>
+      <section class="about wrap" id="sobre-mi" aria-labelledby="bio">
+        <div>
+          <h2 id="bio">Sobre mí</h2>
+          <p
+            >Soy Álvaro Berodia González, desarrollador backend de Cantabria. Desde marzo de 2026 trabajo en
+            Netkia con Symfony, API Platform y FastAPI, mientras estudio Ingeniería Informática en la UNED.</p
+          >
+          <p
+            >Mis proyectos nacen de cosas que hago a diario, como entrenar o revisar mis gastos. El reto que
+            más disfruto es conseguir que los datos lleguen una sola vez, incluso si se corta la conexión a
+            mitad de camino.</p
+          >
+        </div>
+        <div class="timeline">
+          <h3 class="mono">Experiencia y formación</h3>
+          <div><strong>Desarrollador backend</strong><p>Netkia · Desde mar. 2026</p></div>
+          <div><strong>Ingeniería Informática</strong><p>UNED · En curso</p></div>
+          <div
+            ><strong>Técnico Superior en Desarrollo de Aplicaciones Web</strong><p>IES Miguel Herrero</p></div
+          >
+          <div
+            ><strong>Desarrollador web en prácticas</strong
+            ><p>Netkia / Conexión Cantabria · Sep. – dic. 2025</p></div
+          >
+        </div>
+      </section>
+    </main>
+    <footer id="contacto"
+      ><div class="wrap">
+        <div class="connect"
+          ><h2>¿Hablamos<span>?</span></h2
+          ><div class="email"
+            ><a href="mailto:aberodiag@gmail.com"
+              >aberodiag@gmail.com <svg><use href="#ne" /></svg
+            ></a>
+            <button id="copy" aria-label="Copiar correo" title="Copiar correo"
+              ><svg viewBox="0 0 24 24">
+                <rect x="8" y="8" width="12" height="13" rx="2" />
+                <path d="M15 5V3H4v13h1" /></svg></button
+            ><output id="copied"></output></div
+        ></div>
+        <div class="end"
+          ><small>© 2026 Álvaro Berodia</small
+          ><a href="https://github.com/Isalvan" target="_blank" rel="noopener"
+            >GitHub <svg><use href="#ne" /></svg></a
+          ><a href="https://www.linkedin.com/in/alvaro-berodia" target="_blank" rel="noopener"
+            >LinkedIn <svg><use href="#ne" /></svg></a
+          ><a href="#inicio"
+            >Volver arriba <svg><use href="#down" /></svg></a
+        ></div> </div
+    ></footer>
+    <template id="aether-case">
+      <div class="architecture">
+        <p
+          >Aether es el backend que creé para conectar mis apps. Así se comunican cuando me salto un
+          entrenamiento.</p
+        >
+        <div class="flow-example">
+          <div class="board" role="group" aria-label="Explorar el recorrido del aviso">
+            <button type="button" aria-pressed="true"><span>Zenith</span></button>
+            <button type="button" aria-pressed="false"><span>Aether</span></button>
+            <button type="button" aria-pressed="false"><span>Flowt</span></button>
+          </div>
+          <div class="step-copy" aria-live="polite" aria-atomic="true">
+            <h3></h3>
+            <p></p>
+          </div>
+          <div class="transport">
+            <button class="play-flow">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" /></svg>
+              <span></span>
+            </button>
+            <span class="mono"></span>
+            <button class="back-flow" aria-label="Paso anterior"
+              ><svg><use href="#down" /></svg
+            ></button>
+            <button class="next-flow" aria-label="Paso siguiente"
+              ><svg><use href="#down" /></svg
+            ></button>
+          </div>
+        </div>
+        <div class="delivery">
+          <h3>Despliegue continuo</h3>
+          <div class="build-stats">
+            <div><strong>2.787</strong>Tests superados</div>
+            <div><strong>23.972</strong>Comprobaciones</div>
+          </div>
+          <p class="build-date"
+            ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6" /></svg>Despliegue
+            verificado · 14 dic 2026</p
+          >
+          <p
+            >GitHub Actions analiza el código y ejecuta los tests con cada cambio en la rama principal. Si la
+            nueva versión supera todos los controles, se despliega en mi VPS con Docker. Después, GitHub
+            Actions comprueba que el servicio responde.</p
+          >
+        </div>
+        <details>
+          <summary>Cómo evito pérdidas y duplicados</summary>
+          <p
+            >En Laravel guardo cada cambio y su aviso en la misma transacción de PostgreSQL. Si RabbitMQ no
+            responde, el aviso queda pendiente hasta que vuelve la conexión. Flowt identifica cada
+            penalización para que un aviso repetido no mueva dinero dos veces.</p
+          >
+        </details>
+      </div>
+    </template>
+    <dialog aria-labelledby="case-name">
+      <div class="case-content">
+        <div class="case-top"
+          ><h2 id="case-name"></h2
+          ><button class="close" aria-label="Cerrar ficha" autofocus
+            ><svg><use href="#cross" /></svg></button
+        ></div>
+        <div id="case-data"></div>
+      </div>
+    </dialog>
+    <dialog id="viewer" aria-label="Captura ampliada">
+      <div class="viewer-toolbar">
+        <h3 id="view-title"></h3>
+        <button class="close" aria-label="Cerrar ampliación" autofocus
+          ><svg><use href="#cross" /></svg
+        ></button>
+      </div>
+      <div class="viewer-scroll" tabindex="0" role="region" aria-label="Captura de pantalla"></div>
+    </dialog>
+  </body>
+</html>

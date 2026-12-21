@@ -139,7 +139,7 @@ const projects = {
     ],
     text: [
       'Diez vecinos comercian, se pelean, se enamoran y votan sus leyes. Un modelo de lenguaje que corre en mi ordenador decide qué quiere hacer cada uno, según su carácter y lo que recuerda.',
-      'El modelo propone y el servidor manda: comprueba cada acción antes de aplicarla. Si el modelo tarda, la cola pide menos decisiones; si se cae, la aldea sigue con reglas.',
+      'El modelo propone y el servidor manda: comprueba cada acción antes de aplicarla. Si el modelo tarda, la cola pide menos decisiones; si apago el ordenador, la aldea se pausa y sigue donde estaba cuando vuelve.',
     ],
     stack: 'Python · FastAPI · WebSockets · SQLite · Ollama · React · Phaser',
     links: [

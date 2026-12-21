@@ -142,7 +142,10 @@ const projects = {
       'El modelo propone y el servidor manda: comprueba cada acción antes de aplicarla. Si el modelo tarda, la cola pide menos decisiones; si se cae, la aldea sigue con reglas.',
     ],
     stack: 'Python · FastAPI · WebSockets · SQLite · Ollama · React · Phaser',
-    links: [['Código', 'https://github.com/Isalvan/aldea-aether']],
+    links: [
+      ['Ver en directo', 'https://aldea.aetherhub.es'],
+      ['Código', 'https://github.com/Isalvan/aldea-aether'],
+    ],
   },
   zenith: {
     name: 'Zenith',

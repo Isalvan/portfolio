@@ -26,5 +26,5 @@ Se sirve con Caddy desde mi VPS, en el mismo servidor que [Aether](https://hub.a
 - [Flowt](https://github.com/Isalvan/flowt): finanzas personales a partir de los correos del banco.
 - [Zenith Fit](https://github.com/Isalvan/zenith-fit): registro de entrenamientos.
 - [Aldea Aether](https://github.com/Isalvan/aldea-aether): simulador de vida con vecinos que deciden mediante un modelo local.
-- Aether: el backend que conecta las dos (repositorio privado).
+- [Aether](https://github.com/Isalvan/aether-backend): el backend que conecta las dos.
 - [Jobify](https://github.com/Isalvan/jobify-devel): plataforma de empleo, proyecto final de DAW.

@@ -118,7 +118,10 @@ const projects = {
       ],
     ],
     stack: 'Laravel · PostgreSQL · Redis · RabbitMQ · Docker · GitHub Actions',
-    links: [['Probar otras semanas', '#historia']],
+    links: [
+      ['Código', 'https://github.com/Isalvan/aether-backend'],
+      ['Probar otras semanas', '#historia'],
+    ],
   },
   aldea: {
     name: 'Aldea Aether',

@@ -120,6 +120,27 @@ const projects = {
     stack: 'Laravel · PostgreSQL · Redis · RabbitMQ · Docker · GitHub Actions',
     links: [['Probar otras semanas', '#historia']],
   },
+  aldea: {
+    name: 'Aldea Aether',
+    screens: [
+      {
+        label: 'Escritorio',
+        image: 'aldea-escritorio.webp',
+        alt: 'Aldea en pixel art con sus diez vecinos, un jabalí entre los cultivos y la lista de lo que hace cada uno.',
+      },
+      {
+        label: 'Móvil',
+        image: 'aldea-movil.webp',
+        alt: 'Plaza de la aldea en el móvil, con el reloj, los recursos y el menú inferior.',
+      },
+    ],
+    text: [
+      'Diez vecinos comercian, se pelean, se enamoran y votan sus leyes. Un modelo de lenguaje que corre en mi ordenador decide qué quiere hacer cada uno, según su carácter y lo que recuerda.',
+      'El modelo propone y el servidor manda: comprueba cada acción antes de aplicarla. Si el modelo tarda, la cola pide menos decisiones; si se cae, la aldea sigue con reglas.',
+    ],
+    stack: 'Python · FastAPI · WebSockets · SQLite · Ollama · React · Phaser',
+    links: [['Código', 'https://github.com/Isalvan/aldea-aether']],
+  },
   zenith: {
     name: 'Zenith',
     screens: [

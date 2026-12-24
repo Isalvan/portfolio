@@ -170,7 +170,7 @@ const projects = {
       'En el gimnasio uso Zenith para consultar cuánto levanté la última vez, apuntar cada serie y controlar los descansos. En el ordenador reviso cómo evoluciona mi carga semanal.',
       'Si pierdo la cobertura, la sesión se queda en el móvil. Cuando vuelve la conexión, se sincroniza sin duplicar series. Si no alcanzo mi objetivo semanal, Aether calcula cuánto debo apartar para ahorrar.',
     ],
-    stack: 'React · PWA · Firebase · MCP · Vitest · GitHub Actions',
+    stack: 'React · TypeScript · PWA · Capacitor · MCP · GitHub Actions',
     links: [
       ['Código', 'https://github.com/Isalvan/zenith-fit'],
       ['Ver la simulación', '#historia'],
@@ -186,6 +186,30 @@ const projects = {
     ],
     stack: 'Laravel 12 · React 19 · MySQL · Sanctum · Nginx · Docker',
     links: [['Ver código', 'https://github.com/Isalvan/jobify-devel']],
+  },
+  radar: {
+    name: 'Aether Radar',
+    screens: [
+      {
+        label: 'Escritorio',
+        image: 'radar-escritorio.webp',
+        alt: 'Aether Radar con unos auriculares listos para comprar y, debajo, los productos en espera con el motivo de cada uno.',
+      },
+      {
+        label: 'Móvil',
+        image: 'radar-movil.webp',
+        alt: 'Aether Radar en el móvil, con lo que se puede comprar hoy y lo que sigue en espera.',
+      },
+    ],
+    text: [
+      'Guardo el enlace de lo que quiero comprar y Radar apunta su precio cada día. Me avisa cuando está cerca de su mínimo de 90 días y tengo ese dinero en mi hucha de Flowt.',
+      'También señala las rebajas dudosas: compara el precio tachado con el más bajo de los 30 días anteriores. Si la tienda no deja claro cuánto cuesta algo, Radar no se lo inventa y me pide que lo apunte.',
+    ],
+    stack: 'Symfony · API Platform · PostgreSQL · Svelte · TypeScript · Docker',
+    links: [
+      ['Probar la demo', 'https://radar.aetherhub.es'],
+      ['Código', 'https://github.com/Isalvan/aether-radar'],
+    ],
   },
 };
 

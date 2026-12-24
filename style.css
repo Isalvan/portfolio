@@ -748,6 +748,12 @@ sup.mono {
     radial-gradient(ellipse at 85% 0%, #f6a94a 0%, transparent 58%),
     linear-gradient(125deg, #12302c 15%, #2a684d 80%);
 }
+.radar {
+  color: #fcf9ee;
+  background:
+    radial-gradient(ellipse at 85% 0%, #ff7a45 0%, transparent 52%),
+    linear-gradient(125deg, #14208a 15%, #2344cf 80%);
+}
 .town {
   width: 92%;
   top: 37%;
@@ -766,13 +772,13 @@ sup.mono {
   display: none;
 }
 @media (min-width: 721px) {
-  .grid .aldea .wordmark {
+  .grid .wide .wordmark {
     left: 3.3%;
     top: 12.8%;
     gap: 0.7cqw;
     font-size: 3.2cqw;
   }
-  .grid .aldea .wordmark img {
+  .grid .wide .wordmark img {
     width: 3.2cqw;
     height: 3.2cqw;
   }
